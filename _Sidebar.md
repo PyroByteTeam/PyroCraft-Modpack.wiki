@@ -14,6 +14,7 @@
 
 ## 🌍 English Wiki
 - [About](https://github.com/PyroByteTeam/PyroCraft-Modpack/wiki/Wiki-EN)
+- [Installation and Configuration](#about)
 - [Guides](./Wiki_EN.md#-guides)
   - [QOL Mods](#about)
   - [Multiplayer Mods](#about)
@@ -24,6 +25,7 @@
 
 ## 🌍 Русская Wiki
 - [О сборке](https://github.com/PyroByteTeam/PyroCraft-Modpack/wiki/Wiki-RU)
+- [Установка и Конфигурация](#about)
 - [Руководства](./Wiki_RU.md#-руководства)
   - [QOL Моды](#about)
   - [Моды Мультиплеера](#about)
