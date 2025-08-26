@@ -3,7 +3,7 @@
 ---
 
 ## 🏠 Home / Главная
-- [Home / Главная](https://github.com/PyroByteTeam/PyroCraft-Modpack/wiki/PyroCraft-Wiki)
+- [Home / Главная](https://github.com/PyroByteTeam/PyroCraft-Modpack/wiki)
 
 ---
 
