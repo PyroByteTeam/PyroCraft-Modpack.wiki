@@ -80,8 +80,10 @@ RU:
 | Fairy Lights              | Гирлянды и освещение                         | Hanging lights & garlands         |
 | Framed Blocks             | Заполняемые блоки-формы                      | Frame blocks to fill              |
 | Immersive Paintings       | Картины и кастомные картины                  | Paintings & custom paintings      |
+| Chipped                   | Много вариаций Блоков                        | A lot of block variations         |
 | Rechiseled                | Блоки декораций и их переделка               | Decorative blocks & chiseling     |
 | Rechiseled Create         | Автоматизация блоков Rechiseled через Create | Rechiseled automation with Create |
+| Rechiseled Chipped        | Аддон для связки Rechiseled + Chipped        | Addon for Rechiseled + Chipped    |
 | Supplementaries           | Множество декоративных мелочей               | Many decorative objects           |
 | Chimes                    | Функциональные Звенящие Предметы             | Functional Chimes objects         |
 
@@ -103,6 +105,7 @@ RU:
 
 | Mod                             | Description (RU)                           | Description (EN)                          |
 | ------------------------------- | ------------------------------------------ | ----------------------------------------- |
+| Aquaculture 2                   | Продвинутая система рыбалки и другое       | Advanced Fishing System and Expansion     |
 | Let's Do Blooming Nature        | Замена стандартных биомов                  | Replaces vanilla biomes                   |
 | Let's Do Structures             | Структуры Let's Do                         | Let's Do structures                       |
 | Alex’s Caves                    | Пещеры и приключения в них                 | Underground caves & adventures            |
@@ -119,7 +122,7 @@ RU:
 | End Dragon Fight Remastered     | Новый бой с драконом                       | Remastered Ender Dragon fight             |
 | Explorify                       | Улучшенные ванильные структуры             | Improved vanilla structures               |
 | Incendium                       | Структуры, предметы и мобы в Аду           | Nether expansion (structures, mobs, loot) |
-| Moog Structures (4 types)        | Новые структуры для миров                  | New world structures                      |
+| Moog Structures (4 types)       | Новые структуры для миров                 | New world structures                      |
 | Mowzie’s Mobs                   | Боссы и мобы                               | Fantasy bosses & mobs                     |
 | Mythic Mounts                   | Маунты и ездовые звери                     | Rideable creatures & mounts               |
 | Philips Ruins                   | Руины                                      | Ruins                                     |
@@ -162,6 +165,7 @@ RU:
 | Farmer’s Delight              | Еда                       | Food expansion                 |
 | Alex’s Caves Delight          | Аддон FD для Alex’s Caves | FD addon for Alex’s Caves      |
 | Alex Delight                  | Аддон FD для Alex’s Mobs  | FD addon for Alex’s Mobs       |
+| Aquaculture Delight           | Аддон FD для Aquaculture 2| FD addon for Aquaculture 2     |
 | Ars Nouveau Flavors & Delight | Аддон FD для Ars Nouveau  | FD addon for Ars Nouveau       |
 | Chef’s Delight                | Жители для FD             | Villagers for FD               |
 | Ender’s Delight               | Еда Энда                  | End-themed food                |
@@ -170,6 +174,7 @@ RU:
 | Ocean’s Delight               | Морская еда               | Ocean-themed food              |
 | Create Slice & Dice           | Совместимость Create с FD | Create compatibility with FD   |
 | Create Central Kitchen        | Кулинария через Create    | Cooking automation with Create |
+| Gensokyo Delight              | 140+ Японской еды         | 140+ Japanese food variants    |
 
 ---
 
@@ -193,7 +198,6 @@ RU:
 | Create Better Recipes (СС) | Усложнённые рецепты        | Harder recipes         |
 | Create Steam N Rails       | Железные дороги            | Railways expansion     |
 | Create Missions            | Миссии с валютой           | Missions with currency |
-| Create Protection Pixel    | Броня Create               | Special Create armor   |
 | Create Connected           | QOL блоки Create           | QOL blocks for Create  |
 
 <a id="magic"></a>
@@ -241,7 +245,7 @@ RU:
 | Better F3                   | Улучшенный F3                          | Improved F3 screen          |
 | Chat Heads                  | Головы игроков в чате                  | Player heads in chat        |
 | Chat Impressive Animation   | Анимации чата                          | Smooth chat animations      |
-| Corpse                      | Труп игрока с лутом                    | Player corpse with loot     |
+| noes's Gravestones          | Могила игрока с лутом                  | Player gravestone with loot |
 | Curios                      | Доп. слоты                             | Extra slots                 |
 | Draggable Lists             | Удобное перемещение списков            | Draggable lists             |
 | Easy Anvils                 | Улучшенные наковальни                  | Better anvils               |
@@ -280,7 +284,7 @@ RU:
 | Ambient Sounds                 | Атмосферные звуки                          | Ambient sounds                 |
 | Do a Barrel Roll               | Полёт бочкой на элитрах                    | Barrel roll with elytra        |
 | Create Numismatics             | Валюта и торговля                          | Currency & trading             |
-| Emogg                          | Эмодзи                                     | Emojis in chat & signs         |
+| Emojiful                       | Эмодзи в чате и табличках                  | Emojis in chat & signs         |
 | Enhanced Visuals               | Эффекты урона                              | Damage visuals                 |
 | Exposure                       | Фотоаппарат                                | Camera & photography           |
 | Fancy Menu                     | Кастомное меню                             | Custom menu                    |
@@ -312,6 +316,6 @@ RU:
 | TorchMaster                    | Контроль спавна факелами                   | Mob spawn control torches      |
 | Visual Workbench               | Визуальный верстак                         | Visual crafting table          |
 | Immersive Melodies             | Музыкальные инструменты (MIDI)             | Musical instruments (MIDI)     |
-| Reforged (former TieredZ)      | Тиры брони и оружию                        | Tiers of Armor and Weapons     |
+| Stardew Fishing                | Рыбалка из Stardew Valley                  | Stardew Valley Fishing System  |
 
 ---
