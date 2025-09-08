@@ -200,6 +200,7 @@ RU:
 | Create Missions            | Миссии с валютой           | Missions with currency |
 | Create Connected           | QOL блоки Create           | QOL blocks for Create  |
 | Create: Power Loader       | Chunk-Лоадер на Create     | Create Chunk Loader    |
+| Create Protection Pixel    | Броня Create               | Create Armor           |
 
 <a id="magic"></a>
 
@@ -277,46 +278,47 @@ RU:
 
 ## 🧰 Utility & Misc
 
-| Mod                            | Description (RU)                           | Description (EN)               |
-| ------------------------------ | ------------------------------------------ | ------------------------------ |
-| Better Combat                  | Анимации Боя                               | Fighting Animations            |
-| Let's Do Liquids               | Совместимость жидкостей Let's Do           | Let's Do liquids compatibility |
-| Let's Do Compat                | Совместимость Let's Do + FD                | Let's Do + FD compatibility    |
-| Ambient Sounds                 | Атмосферные звуки                          | Ambient sounds                 |
-| Do a Barrel Roll               | Полёт бочкой на элитрах                    | Barrel roll with elytra        |
-| Create Numismatics             | Валюта и торговля                          | Currency & trading             |
-| Emojiful                       | Эмодзи в чате и табличках                  | Emojis in chat & signs         |
-| Enhanced Visuals               | Эффекты урона                              | Damage visuals                 |
-| Exposure                       | Фотоаппарат                                | Camera & photography           |
-| Fancy Menu                     | Кастомное меню                             | Custom menu                    |
-| Jade                           | Информация о блоке                         | Block information              |
-| JEI                            | Просмотр рецептов                          | Recipe viewer                  |
-| JEI Integrations               | Расширенные рецепты                        | Extra JEI features             |
-| EMI                            | Продвинутый просмотр рецептов              | Advanced Recipe Viewer         |
-| Advanced Loot Info             | EMI Аддон на продвинутую информацию о луте | EMI advanced loot info add-On  |
-| EMI Create Schematics          | EMI Аддон на сохранение предметов схематики| EMI schematic requirement addon|
-| EMI Ores                       | EMI Аддон на высоту руд                    | EMI ore height Add-On          |
-| EMI Enchants                   | EMI Аддон на информацию о чарах            | EMI enchanting info add-On     |
-| EMI Trades                     | EMI Аддон на трейды жителей                | EMI villager trades add-On     |
-| JourneyMap                     | Карта                                      | Map                            |
-| Explorer’s Compass             | Компас на структуры                        | Structure compass              |
-| Nature Compass                 | Компас на биомы                            | Biome compass                  |
-| Joy of Painting                | Рисование                                  | Painting                       |
-| Lootr                          | Уникальный лут                             | Unique loot per player         |
-| Modonomicon                    | Документация                               | Documentation                  |
-| Patchouli                      | Книжки документации                        | Documentation books            |
-| Not Enough Animations          | Анимации игрока                            | Extra player animations        |
-| Presence Footsteps             | Реалистичные шаги                          | Realistic footsteps            |
-| Seamless Loading Screen        | Красивый загрузочный экран                 | Seamless loading screen        |
-| Simple Voice Chat              | Голосовой чат                              | Voice chat                     |
-| Simple Voice Radio             | Радио и антенны                            | Radios & transmitters          |
-| Spice of Life: Valheim Updated | Система еды как в Valheim                  | Valheim-style food system      |
-| Sophisticated Backpacks        | Рюкзаки с модулями                         | Modular backpacks              |
-| Sounds                         | Звуки инвентаря                            | Inventory & interaction sounds |
-| Table Top Craft                | Настольные игры                            | Tabletop games                 |
-| TorchMaster                    | Контроль спавна факелами                   | Mob spawn control torches      |
-| Visual Workbench               | Визуальный верстак                         | Visual crafting table          |
-| Immersive Melodies             | Музыкальные инструменты (MIDI)             | Musical instruments (MIDI)     |
-| Stardew Fishing                | Рыбалка из Stardew Valley                  | Stardew Valley Fishing System  |
+| Mod                            | Description (RU)                           | Description (EN)                 |
+| ------------------------------ | ------------------------------------------ | -------------------------------- |
+| Better Combat                  | Анимации Боя                               | Fighting Animations              |
+| Let's Do Liquids               | Совместимость жидкостей Let's Do           | Let's Do liquids compatibility   |
+| Let's Do Compat                | Совместимость Let's Do + FD                | Let's Do + FD compatibility      |
+| Ambient Sounds                 | Атмосферные звуки                          | Ambient sounds                   |
+| Do a Barrel Roll               | Полёт бочкой на элитрах                    | Barrel roll with elytra          |
+| Create Numismatics             | Валюта и торговля                          | Currency & trading               |
+| Emojiful                       | Эмодзи в чате и табличках                  | Emojis in chat & signs           |
+| Enhanced Visuals               | Эффекты урона                              | Damage visuals                   |
+| Exposure                       | Фотоаппарат                                | Camera & photography             |
+| Fancy Menu                     | Кастомное меню                             | Custom menu                      |
+| Jade                           | Информация о блоке                         | Block information                |
+| JEI                            | Просмотр рецептов                          | Recipe viewer                    |
+| JEI Integrations               | Расширенные рецепты                        | Extra JEI features               |
+| EMI                            | Продвинутый просмотр рецептов              | Advanced Recipe Viewer           |
+| Advanced Loot Info             | EMI Аддон на продвинутую информацию о луте | EMI advanced loot info add-On    |
+| EMI Create Schematics          | EMI Аддон на сохранение предметов схематики| EMI schematic requirement addon  |
+| EMI Ores                       | EMI Аддон на высоту руд                    | EMI ore height Add-On            |
+| EMI Enchants                   | EMI Аддон на информацию о чарах            | EMI enchanting info add-On       |
+| EMI Trades                     | EMI Аддон на трейды жителей                | EMI villager trades add-On       |
+| JourneyMap                     | Карта                                      | Map                              |
+| Explorer’s Compass             | Компас на структуры                        | Structure compass                |
+| Nature Compass                 | Компас на биомы                            | Biome compass                    |
+| Joy of Painting                | Рисование                                  | Painting                         |
+| Lootr                          | Уникальный лут                             | Unique loot per player           |
+| Modonomicon                    | Документация                               | Documentation                    |
+| Patchouli                      | Книжки документации                        | Documentation books              |
+| Not Enough Animations          | Анимации игрока                            | Extra player animations          |
+| Presence Footsteps             | Реалистичные шаги                          | Realistic footsteps              |
+| Seamless Loading Screen        | Красивый загрузочный экран                 | Seamless loading screen          |
+| Plasmo Voice                   | Голосовой чат                              | Voice chat                       |
+| pv-addon-whisper               | Аддон на голосовой чат добавляющий шепот   | Voice chat Addon adding whisper  |
+| pv-addon-soundphysics          | Аддон на голосовой чат для soundphysics    | Voice chat Addon for soundphysics|
+| Spice of Life: Valheim Updated | Система еды как в Valheim                  | Valheim-style food system        |
+| Sophisticated Backpacks        | Рюкзаки с модулями                         | Modular backpacks                |
+| Sounds                         | Звуки инвентаря                            | Inventory & interaction sounds   |
+| Table Top Craft                | Настольные игры                            | Tabletop games                   |
+| TorchMaster                    | Контроль спавна факелами                   | Mob spawn control torches        |
+| Visual Workbench               | Визуальный верстак                         | Visual crafting table            |
+| Immersive Melodies             | Музыкальные инструменты (MIDI)             | Musical instruments (MIDI)       |
+| Stardew Fishing                | Рыбалка из Stardew Valley                  | Stardew Valley Fishing System    |
 
 ---
