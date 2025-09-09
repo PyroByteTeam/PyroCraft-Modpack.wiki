@@ -13,7 +13,7 @@
 ---
 
 ## 🌍 English Wiki
-- [About](https://github.com/PyroByteTeam/PyroCraft-Modpack/wiki/Wiki-EN)
+- [About](https://github.com/PyroByteTeam/PyroCraft-Modpack/wiki/EN-About)
 - [Installation and Configuration](#about)
 - [FAQ and Troubleshooting](./Wiki_EN.md#-guides)
 
