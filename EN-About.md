@@ -1,7 +1,7 @@
 # PyroCraft
 
 If you encounter bugs or issues, please report them on our [GitHub page](https://github.com/PyroByteTeam/PyroCraft-Modpack).  
-📖 **Important: Please read the [Installation Guide](./INSTALL.md) before playing.**
+📖 **Important: Please read the [Installation Guide](https://github.com/PyroByteTeam/PyroCraft-Modpack/wiki/EN-Install-and-FAQ) before playing.**
 
 ---
 
