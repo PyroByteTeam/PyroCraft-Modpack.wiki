@@ -20,6 +20,6 @@
 ---
 
 ## 🌍 Русская Wiki
-- [О сборке](https://github.com/PyroByteTeam/PyroCraft-Modpack/wiki/RU-%D0%98%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F)
+- [О сборке](https://github.com/PyroByteTeam/PyroCraft-Modpack/wiki/RU-Info)
 - [Установка и Конфигурация](#about)
 - [ЧаВо и диагностика](./Wiki_RU.md#-руководства)
