@@ -1,7 +1,7 @@
 ---
 
 ## 🌍 Language / Язык
-- [English Wiki](https://github.com/PyroByteTeam/PyroCraft-Modpack/wiki/Wiki-EN) | [Русская Wiki](https://github.com/PyroByteTeam/PyroCraft-Modpack/wiki/Wiki-RU)
+- [English Wiki](https://github.com/PyroByteTeam/PyroCraft-Modpack/wiki/EN-About) | [Русская Wiki](https://github.com/PyroByteTeam/PyroCraft-Modpack/wiki/RU-About)
 
 ---
 
