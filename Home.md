@@ -14,8 +14,8 @@ If you want to create a wiki in your language, please dm us in Discord (link wil
 - [Modlist / Список модов](https://github.com/PyroByteTeam/PyroCraft-Modpack/wiki/Modlist)
 
 ### 🌍 Wiki Pages / Страницы вики
-- [English Wiki](https://github.com/PyroByteTeam/PyroCraft-Modpack/wiki/Wiki-EN)  
-- [Русская Wiki](https://github.com/PyroByteTeam/PyroCraft-Modpack/wiki/Wiki-RU)
+- [English Wiki](https://github.com/PyroByteTeam/PyroCraft-Modpack/wiki/EN-About)  
+- [Русская Wiki](https://github.com/PyroByteTeam/PyroCraft-Modpack/wiki/RU-About)
 
 ---
 
