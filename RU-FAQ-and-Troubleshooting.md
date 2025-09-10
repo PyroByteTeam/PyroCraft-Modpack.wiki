@@ -27,6 +27,53 @@
 - Сервер должен запускаться на **Forge 47.4.6**.  
 - Если используете хостинг — проверьте, что выделено достаточно ОЗУ (рекомендуется 10 ГБ).  
 
+### 🚪 FAQ – Ошибка DimensionalDoors при подключении к серверу
+
+Если появляется ошибка, что **версия DimensionalDoors не совпадает**, хотя и на клиенте, и на сервере стоит **одинаковая версия**, проблема обычно в конфигурации сервера.
+
+---
+
+## ✅ Как исправить
+
+1. Перейдите в папку сервера:  
+`config/dimdoors-config.json`
+2. Найдите этот участок:
+```json
+"doors": {
+    "closeDoorBehind": true,
+    "doorList": {
+      "mode": "DISABLE",
+      "doors": []
+    }
+},
+```
+3. Замените его на:
+```json
+"doors": {
+    "closeDoorBehind": true,
+    "doorList": {
+      "mode": "ENABLE",
+      "doors": [
+        "minecraft:jungle_door",
+        "minecraft:mangrove_door",
+        "minecraft:birch_door",
+        "minecraft:cherry_door",
+        "minecraft:bamboo_door",
+        "minecraft:spruce_door",
+        "minecraft:warped_door",
+        "minecraft:dark_oak_door",
+        "minecraft:oak_door",
+        "minecraft:crimson_door",
+        "minecraft:iron_door",
+        "minecraft:acacia_door"
+      ]
+    },
+    "placeRiftsInCreativeMode": true
+},
+```
+4. Сохраните файл и перезапустите сервер.
+👉 Это гарантирует совпадение конфигов клиента и сервера, устраняя ошибку.
+
 ---
 
 ## Проблемы с модом Create
