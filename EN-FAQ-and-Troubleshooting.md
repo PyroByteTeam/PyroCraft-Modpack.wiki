@@ -27,6 +27,50 @@ If you don’t see your problem listed here, please open an [issue on GitHub](ht
 - Make sure the server is running **Forge 47.4.6**.  
 - If using a host, confirm that enough RAM is allocated (10 GB recommended).  
 
+### 🚪 Error: DimensionalDoors version mismatch when joining a server
+If you see an error saying your **DimensionalDoors version does not match**, but both the client and server are on the **same version**, it’s usually caused by the server config.
+
+To fix this:
+
+1. Go to your server folder:  
+`config/dimdoors-config.json`
+2. Find this section:
+```json
+"doors": {
+    "closeDoorBehind": true,
+    "doorList": {
+      "mode": "DISABLE",
+      "doors": []
+    }
+ },
+```
+3. Replace it with:
+```json
+"doors": {
+    "closeDoorBehind": true,
+    "doorList": {
+      "mode": "ENABLE",
+      "doors": [
+        "minecraft:jungle_door",
+        "minecraft:mangrove_door",
+        "minecraft:birch_door",
+        "minecraft:cherry_door",
+        "minecraft:bamboo_door",
+        "minecraft:spruce_door",
+        "minecraft:warped_door",
+        "minecraft:dark_oak_door",
+        "minecraft:oak_door",
+        "minecraft:crimson_door",
+        "minecraft:iron_door",
+        "minecraft:acacia_door"
+      ]
+    },
+    "placeRiftsInCreativeMode": true
+},
+```
+4. Save the file and restart the server.
+👉 This ensures the client and server configs match, resolving the mismatch error.
+
 ---
 
 ## Create Mod Issues
