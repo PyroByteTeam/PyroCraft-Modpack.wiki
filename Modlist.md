@@ -206,6 +206,13 @@ RU:
 | Create: Power Loader       | Chunk-Лоадер на Create     | Create Chunk Loader    |
 | Create Protection Pixel    | Броня Create               | Create Armor           |
 | Create:Enchantment Industry| Обработка Опыта            | Experience Handling    |
+| Create Crafts and Additions | Электрика и доп. механизмы Create | Electrical devices & extra machinery |
+| Create New Age              | Энергосистема и прогресс для Create | Energy system & progression for Create |
+| Better Motors               | Улучшенные моторы и механизмы | Improved motors and mechanisms |
+| Create: Tramways            | Трамваи и рельсы для Create | Tramways & rail system for Create |
+| Create Petrol Parts         | Нефтепродукты и детали для Create | Petroleum parts & components for Create |
+| Sophisticated Backpacks Create Integration | Интеграция рюкзаков с Create | Backpacks integration with Create |
+| Sophisticated Storage Create Integration  | Интеграция хранилищ с Create | Storage integration with Create |
 
 <a id="magic"></a>
 
@@ -234,6 +241,10 @@ RU:
 | Warium                     | Оружие, пушки, бомбы         | Weapons, cannons, bombs  |
 | Warium Computers           | Warium + CC                  | Warium + CC integration  |
 | Warium Ponder + JEI        | JEI Ponder для Warium        | Warium content in JEI    |
+| Mekanism                   | Технологии, энергия, машины  | High-tech machinery & energy |
+| Mekanism Generators        | Генераторы энергии Mekanism  | Mekanism power generation |
+| Mekanism Curios            | Интеграция Mekanism с Curios | Curios integration for Mekanism |
+| Mekanism Covers            | Коверы/панели для Mekanism   | Covers/panels for Mekanism |
 
 ---
 
@@ -272,6 +283,7 @@ RU:
 | Tool Leveling+              | Прокачка инструментов                  | Tool leveling beyond limits |
 | Trash Slot                  | Мусорный слот                          | Trash slot                  |
 | WhatAreTheyUpTo             | Показ анимаций игроков                 | Shows player actions        |
+| Figura                      | Кастомные модели игроков               | Custom player models        |
 
 ---
 
@@ -325,5 +337,6 @@ RU:
 | Simply More                    | Аддон на Simply Swords                     | Simply Swords addon      |
 | Spartan Shields & Weaponry     | Щиты и оружие                              | Shields & weaponry       |
 | Tinkers Construct              | Кастомные инструменты                      | Custom tools & smelting  |
+| Packet Fixer                   | Фиксы сетевых пакетов                      | Network packet fixes             |
 
 ---
